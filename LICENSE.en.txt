@@ -1,0 +1,31 @@
+﻿DARTRAD STUDIO LICENSE AGREEMENT
+Version 1.0, December 2026
+
+Licensor: Herbert Junior (VBC SoftSuite). Contact: contact@vbcsoftsuite.com
+
+By installing or using DartRAD Studio (the "Software"), you accept these terms. If you do not accept them, do not install or use the Software.
+
+1. License. The licensor grants you, free of charge, a personal, non-exclusive, non-transferable license to install and use the Software on as many computers as you like, to build applications, including commercial applications.
+
+2. Your applications. The applications you build with the Software are yours. You may use, sell and distribute them as you wish. The code the Software copies into your projects (the DartRAD "runtime", in the lib/rad folder) is governed by the license in section 4.
+
+3. Restrictions. Without the licensor's written permission, you may not:
+   a) sell, rent or transfer the Software or its installer, or charge for distributing them;
+   b) distribute a modified Software or installer, or present them as someone else's work;
+   c) remove or alter the copyright notices, the trademarks or this license;
+   d) use the Software, or parts of it, to build a competing product (another development environment or code generator with the same purpose).
+   Nothing in this license limits the rights the law grants you that cannot be waived by contract, in particular making a backup copy and studying the Software or decompiling it to the extent needed for interoperability (Portuguese Decree-Law 252/94 and Directive 2009/24/EC).
+
+4. Runtime. The runtime is distributed under the DartRAD Runtime License, version 1.0 (SPDX: LicenseRef-DartRAD-Runtime-1.0), which allows using, modifying and distributing it inside applications built with the Software, including commercial applications. The full text is placed in every project, in lib/rad/LICENSE-RUNTIME.txt.
+
+5. Third-party components. The Software uses third-party components (Flutter, Dart, packages and, if you choose them, tools downloaded during installation), each under its own license, listed in THIRD-PARTY.txt in the program folder. Those licenses prevail over this one for those components.
+
+6. Copyright and trademarks. The Software is protected by copyright. "DartRAD Studio" and "VBC SoftSuite" are names of the licensor. This license does not transfer any ownership to you.
+
+7. No warranty. The Software is provided free of charge, "as is", without any warranty that it is error-free or fit for a particular purpose, to the extent permitted by law.
+
+8. Liability. To the extent permitted by law, the licensor is not liable for indirect damages, loss of data or of profits arising from the use of the Software. This limitation does not apply to damages caused intentionally or by gross negligence, nor to other cases where the law does not allow it.
+
+9. Termination. The license ends if you breach these terms. You may end it at any time by uninstalling the Software.
+
+10. Governing law and courts. Portuguese law applies and the Portuguese courts have jurisdiction, without prejudice to the mandatory consumer protection rules of the country where you live, which still apply if you are a consumer.

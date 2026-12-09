@@ -1,0 +1,77 @@
+﻿DartRAD Studio - componentes de terceiros / third-party components
+==================================================================
+
+O DartRAD Studio é da VBC SoftSuite. O setup não traz estes programas dentro de si (salvo o
+OpenJarvis, no componente LaLa): descarrega-os da origem indicada, só os que escolheres, e cada
+um fica com a sua própria licença, que vem com ele.
+
+DartRAD Studio belongs to VBC SoftSuite. The installer does not carry these programs (except
+OpenJarvis, in the LaLa component): it downloads them from the source shown, only the ones you
+choose, and each keeps its own license, which comes with it.
+
+
+DESCARREGADOS PELO SETUP DO DARTRAD / DOWNLOADED BY THE DARTRAD INSTALLER
+
+  Flutter SDK 3.47.8      storage.googleapis.com (flutter.dev)       BSD 3-Clause
+  Git portátil (MinGit)   github.com/git-for-windows                 GPL 2.0
+  Python 3.12             python.org                                 PSF License
+  uv                      github.com/astral-sh/uv                    MIT ou/or Apache 2.0
+  Ollama                  github.com/ollama/ollama                   MIT
+  Visual Studio Build     download.visualstudio.microsoft.com        Termos da Microsoft, aceites
+  Tools (C++)                                                        no instalador dela / Microsoft
+                                                                     terms, accepted in its own installer
+
+
+NA PASTA DO PROGRAMA / IN THE PROGRAM FOLDER
+
+  Runtime do Visual C++ (Microsoft), ao lado do dartrad_studio.exe, sem modificações / next to
+  dartrad_studio.exe, unmodified. Origem / source: Visual Studio 2026 Community (canal estável /
+  stable channel VisualStudio.18.Release, 18.11.0), pasta / folder
+  VC\Redist\MSVC\14.51.36231\x64\Microsoft.VC145.CRT. Assinatura da Microsoft válida / valid
+  Microsoft signature (Get-AuthenticodeSignature, 08/12/2026).
+
+  msvcp140.dll        14.51.36247.0  SHA-256 7C26614E1D733892C2DEAC7E245CE115504B1D80592DD0A01B08E3E5A55F89CA
+  vcruntime140.dll    14.51.36247.0  SHA-256 D1F4225DF2CD877DBF130D5668A021DCE3F94118455FF5EC952061C30AFC9CE7
+  vcruntime140_1.dll  14.51.36247.0  SHA-256 A7146C08F89FE5B04541AB507CDB59FF7B44534D4BA3C668A426C6450A03434E
+
+  Licença / license: "Distributable Code" dos termos do Visual Studio, secção "Visual C++ Runtime
+  Files": "Subject to the License Terms for the software, you may copy and distribute with your
+  program any of the files within the following folder and its subfolders except as noted below.
+  You may not modify these files." ([VisualStudioFolder]\VC\redist)
+  https://learn.microsoft.com/en-us/visualstudio/releases/2026/redistribution (lida a / read on
+  08/12/2026).
+
+
+NO COMPONENTE LALA / IN THE LALA COMPONENT
+
+  OpenJarvis              github.com/open-jarvis/OpenJarvis          Apache 2.0
+                          (LaLa\OpenJarvis\LICENSE; código original sem alterações / original
+                          code unmodified; o que foi acrescentado está em gui e ponte)
+  Bibliotecas do LaLa     ver LaLa\acervo\FONTES_DA_BIBLIOTECA.txt; cada pasta tem o LICENSE
+  (documentação Flutter   original / see that file; each folder has its original LICENSE
+  e Dart)
+
+
+DESCARREGADOS DEPOIS PELO INSTALADOR DO LALA, SÓ SE ACEITARES
+DOWNLOADED LATER BY THE LALA INSTALLER, ONLY IF YOU ACCEPT
+
+  Voz "Faber" (português  huggingface.co/rhasspy/piper-voices        repositório MIT / MIT repository;
+  do Brasil), Piper                                                  treinada com dados CC0, ajustada
+                                                                     de um modelo-base Hi-Fi TTS cuja
+                                                                     licença não foi conferida / trained
+                                                                     on CC0 data, fine-tuned from a
+                                                                     Hi-Fi TTS base model whose license
+                                                                     was not checked
+  Voz "LJ Speech"         huggingface.co/rhasspy/piper-voices        repositório MIT / MIT repository;
+  (inglês / English),     (en/en_US/ljspeech/medium; opcional, 64 MB, treinada do zero com o conjunto
+  Piper                   pergunta antes e confere o SHA-256 /       LJ Speech, de domínio público /
+                          optional, asks first, checks SHA-256)      trained from scratch on the
+                                                                     public-domain LJ Speech dataset
+  Transcrição Whisper     huggingface.co/Systran/faster-whisper-small
+  "small"                 (ver o cartão do modelo / see the model card)
+  Bibliotecas Python      pypi.org: onnxruntime, piper-tts, faster-whisper, ctranslate2, tokenizers,
+  da voz / voice Python   av, huggingface-hub, sounddevice, cffi, pycparser (a licença de cada uma
+  libraries               vem com o pacote / each one's license comes with the package)
+  Modelos do Ollama       ollama.com, em "Configurar o LaLa", perguntando antes / in "Set up
+                          LaLa", asking first (cada modelo com a sua licença / each model with
+                          its own license)
