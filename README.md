@@ -1,8 +1,10 @@
 # DartRAD Studio
 
+**Visual IDE for Flutter, Delphi style.**
+
 Português: [README.pt.md](README.pt.md)
 
-A visual IDE for Flutter, for people who work the Delphi way. You drop components from the palette onto a
+Made for people who work the Delphi way. You drop components from the palette onto a
 form, set them up in the Object Inspector and write the event code in Dart. What comes out is a regular
 Flutter project, for Windows, Android and Web.
 
