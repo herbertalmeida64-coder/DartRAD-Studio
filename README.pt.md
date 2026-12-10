@@ -1,11 +1,11 @@
 # DartRAD Studio
 
-**IDE visual para Flutter, ao estilo Delphi.**
+**IDE visual para apps Flutter™, ao estilo Delphi.**
 
 English: [README.md](README.md)
 
 Feito para quem trabalha à maneira do Delphi. Pões os componentes da paleta no
-formulário, acertas as propriedades no Object Inspector e escreves o código dos eventos em Dart. O resultado
+formulário, acertas as propriedades no Object Inspector e escreves o código dos eventos em Dart™. O resultado
 é um projeto Flutter normal, para Windows, Android e Web.
 
 O DartRAD Studio é grátis e vai continuar a ser, sem funcionalidades fechadas.
@@ -86,5 +86,6 @@ que vem com ele estão em [LICENCAS_TERCEIROS.txt](LICENCAS_TERCEIROS.txt).
 
 Feito por Herbert Junior, na VBC SoftSuite.
 
-Delphi é marca da Embarcadero. Flutter e Dart são marcas da Google. O DartRAD Studio não tem ligação a
-nenhuma das duas empresas.
+Flutter e o logótipo associado são marcas da Google LLC. Dart e o logótipo associado são marcas da Google
+LLC. Não somos apoiados pela Google LLC nem temos ligação a ela. Delphi é marca da Embarcadero, com quem
+também não temos ligação.
