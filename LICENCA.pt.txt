@@ -1,9 +1,10 @@
-﻿LICENÇA DE UTILIZAÇÃO DO DARTRAD STUDIO
+﻿LICENÇA DE UTILIZAÇÃO DO DARTRAD IDE
 Versão 1.0, dezembro de 2026
+Revisão editorial de 10/12/2026: nome do produto; sem mudança de direitos nem obrigações.
 
 Titular: Herbert Junior (VBC SoftSuite). Contacto: contact@vbcsoftsuite.com
 
-Ao instalar ou usar o DartRAD Studio ("o Programa"), aceita estas condições. Se não as aceitar, não instale nem use o Programa.
+Nesta licença, "o IDE" é o DartRAD IDE (antes DartRAD Studio), ou o nome que o titular lhe venha a dar. Ao instalar ou usar o IDE ("o Programa"), aceita estas condições. Se não as aceitar, não instale nem use o Programa.
 
 1. Licença. O titular concede-lhe, gratuitamente, uma licença pessoal, não exclusiva e intransmissível para instalar e usar o Programa, em quantos computadores quiser, para fazer aplicações, incluindo aplicações comerciais.
 
@@ -20,7 +21,7 @@ Ao instalar ou usar o DartRAD Studio ("o Programa"), aceita estas condições. S
 
 5. Componentes de terceiros. O Programa usa componentes de terceiros (Flutter, Dart, pacotes e, se os escolher, ferramentas descarregadas na instalação), cada um com a sua licença, listados em THIRD-PARTY.txt na pasta do programa. Essas licenças prevalecem sobre esta para esses componentes.
 
-6. Direitos de autor e marcas. O Programa é protegido por direitos de autor. "DartRAD Studio" e "VBC SoftSuite" são nomes do titular. Esta licença não lhe transfere nenhum direito de propriedade.
+6. Direitos de autor e marcas. O Programa é protegido por direitos de autor. Os nomes do IDE (incluindo "DartRAD IDE" e "DartRAD Studio") e "VBC SoftSuite" são nomes do titular. Esta licença não lhe transfere nenhum direito de propriedade.
 
 7. Sem garantia. O Programa é fornecido gratuitamente, "tal como está", sem garantia de que não tenha erros ou de que sirva para um fim concreto, na medida em que a lei o permita.
 

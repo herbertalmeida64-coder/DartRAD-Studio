@@ -1,11 +1,11 @@
-﻿DartRAD Studio - componentes de terceiros / third-party components
+﻿DartRAD IDE - componentes de terceiros / third-party components
 ==================================================================
 
-O DartRAD Studio é da VBC SoftSuite. O setup não traz estes programas dentro de si (salvo o
+O DartRAD IDE é da VBC SoftSuite. O setup não traz estes programas dentro de si (salvo o
 OpenJarvis, no componente LaLa): descarrega-os da origem indicada, só os que escolheres, e cada
 um fica com a sua própria licença, que vem com ele.
 
-DartRAD Studio belongs to VBC SoftSuite. The installer does not carry these programs (except
+DartRAD IDE belongs to VBC SoftSuite. The installer does not carry these programs (except
 OpenJarvis, in the LaLa component): it downloads them from the source shown, only the ones you
 choose, and each keeps its own license, which comes with it.
 
