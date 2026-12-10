@@ -1,6 +1,6 @@
-# DartRAD Studio
+# DartRAD IDE
 
-**Visual IDE for Flutter™ apps, Delphi style.**
+**Visual IDE for Flutter™ apps, Delphi style.** Formerly called DartRAD Studio.
 
 Português: [README.pt.md](README.pt.md)
 
@@ -8,24 +8,24 @@ Made for people who work the Delphi way. You drop components from the palette on
 form, set them up in the Object Inspector and write the event code in Dart™. What comes out is a regular
 Flutter project, for Windows, Android and Web.
 
-DartRAD Studio is free and will stay free, with no locked features.
+DartRAD IDE is free and will stay free, with no locked features.
 
-![The DartRAD Studio designer](img/designer-en.png)
+![The DartRAD IDE designer](img/designer-en.png)
 
 ## Download
 
-**[Download DartRAD Studio 1.0.0 for Windows](https://github.com/herbertalmeida64-coder/DartRAD-Studio/releases/download/v1.0.0/DartRAD_Studio_1.0.0_setup.exe)** (51 MB)
+**[Download DartRAD IDE 1.0.1 for Windows](https://github.com/herbertalmeida64-coder/DartRAD-Studio/releases/download/v1.0.1/DartRAD_IDE_1.0.1_setup.exe)** (52 MB)
 
 SHA-256 of the installer:
 
 ```
-50ceed8dd9630b3763bf0db3d283f81cfa6093a8f8ccc065260da7005e952286
+988c5e362a3201b2d5364e157218b4775d6664b533100b6667e11d8bebfe8941
 ```
 
 To check the file you downloaded, run this in PowerShell and compare the result with the line above:
 
 ```powershell
-Get-FileHash .\DartRAD_Studio_1.0.0_setup.exe -Algorithm SHA256
+Get-FileHash .\DartRAD_IDE_1.0.1_setup.exe -Algorithm SHA256
 ```
 
 Every version is on the [Releases](https://github.com/herbertalmeida64-coder/DartRAD-Studio/releases) page.
@@ -69,7 +69,7 @@ This repository holds the installers and nothing else. It has no source code.
 
 ## Licence
 
-DartRAD Studio is free to use, on as many computers as you like, and you can build commercial apps with it.
+DartRAD IDE is free to use, on as many computers as you like, and you can build commercial apps with it.
 The apps you make with DartRAD are yours. The full terms are in the end-user licence agreement,
 [LICENSE.en.txt](LICENSE.en.txt), which the installer also shows. The licences of the third-party software
 that ships with it are in [LICENCAS_TERCEIROS.txt](LICENCAS_TERCEIROS.txt).

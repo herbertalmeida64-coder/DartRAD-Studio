@@ -1,6 +1,6 @@
-# DartRAD Studio
+# DartRAD IDE
 
-**IDE visual para apps Flutter™, ao estilo Delphi.**
+**IDE visual para apps Flutter™, ao estilo Delphi.** Antes chamado DartRAD Studio.
 
 English: [README.md](README.md)
 
@@ -8,25 +8,25 @@ Feito para quem trabalha à maneira do Delphi. Pões os componentes da paleta no
 formulário, acertas as propriedades no Object Inspector e escreves o código dos eventos em Dart™. O resultado
 é um projeto Flutter normal, para Windows, Android e Web.
 
-O DartRAD Studio é grátis e vai continuar a ser, sem funcionalidades fechadas.
+O DartRAD IDE é grátis e vai continuar a ser, sem funcionalidades fechadas.
 
-![O designer do DartRAD Studio](img/designer-pt.png)
+![O designer do DartRAD IDE](img/designer-pt.png)
 
 ## Descarregar
 
-**[Descarregar o DartRAD Studio 1.0.0 para Windows](https://github.com/herbertalmeida64-coder/DartRAD-Studio/releases/download/v1.0.0/DartRAD_Studio_1.0.0_setup.exe)** (51 MB)
+**[Descarregar o DartRAD IDE 1.0.1 para Windows](https://github.com/herbertalmeida64-coder/DartRAD-Studio/releases/download/v1.0.1/DartRAD_IDE_1.0.1_setup.exe)** (52 MB)
 
 SHA-256 do instalador:
 
 ```
-50ceed8dd9630b3763bf0db3d283f81cfa6093a8f8ccc065260da7005e952286
+988c5e362a3201b2d5364e157218b4775d6664b533100b6667e11d8bebfe8941
 ```
 
 Para conferir o ficheiro que descarregaste, corre isto no PowerShell e compara o resultado com a linha de
 cima:
 
 ```powershell
-Get-FileHash .\DartRAD_Studio_1.0.0_setup.exe -Algorithm SHA256
+Get-FileHash .\DartRAD_IDE_1.0.1_setup.exe -Algorithm SHA256
 ```
 
 Todas as versões estão na página [Releases](https://github.com/herbertalmeida64-coder/DartRAD-Studio/releases).
@@ -70,7 +70,7 @@ Este repositório guarda os instaladores e mais nada. Não tem código-fonte.
 
 ## Licença
 
-O DartRAD Studio é de uso gratuito, em quantos computadores quiseres, e podes fazer apps comerciais com ele.
+O DartRAD IDE é de uso gratuito, em quantos computadores quiseres, e podes fazer apps comerciais com ele.
 As apps que fazes com o DartRAD são tuas. Os termos completos estão no contrato de licença de utilizador
 final, [LICENCA.pt.txt](LICENCA.pt.txt), que o instalador também mostra. As licenças do software de terceiros
 que vem com ele estão em [LICENCAS_TERCEIROS.txt](LICENCAS_TERCEIROS.txt).
