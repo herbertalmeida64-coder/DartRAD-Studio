@@ -14,19 +14,19 @@ O DartRAD IDE é grátis e vai continuar a ser, sem funcionalidades fechadas.
 
 ## Descarregar
 
-**[Descarregar o DartRAD IDE 1.0.2 para Windows](https://github.com/herbertalmeida64-coder/DartRAD-Studio/releases/download/v1.0.2/DartRAD_IDE_1.0.2_setup.exe)** (52 MB)
+**[Descarregar o DartRAD IDE 1.0.3 para Windows](https://github.com/herbertalmeida64-coder/DartRAD-Studio/releases/download/v1.0.3/DartRAD_IDE_1.0.3_setup.exe)** (52 MB)
 
 SHA-256 do instalador:
 
 ```
-309b2e266c62ec1dd6514bb42d24f95aa12bd1bc31c3206240d857b4de3d12d8
+65732e2b922c2945afe46ebe9498cd39a9f4a9c4e982dde1ac9e7b52b0eaaeaf
 ```
 
 Para conferir o ficheiro que descarregaste, corre isto no PowerShell e compara o resultado com a linha de
 cima:
 
 ```powershell
-Get-FileHash .\DartRAD_IDE_1.0.2_setup.exe -Algorithm SHA256
+Get-FileHash .\DartRAD_IDE_1.0.3_setup.exe -Algorithm SHA256
 ```
 
 Todas as versões estão na página [Releases](https://github.com/herbertalmeida64-coder/DartRAD-Studio/releases).
