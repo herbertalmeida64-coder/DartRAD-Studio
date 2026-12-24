@@ -14,18 +14,18 @@ DartRAD IDE is free and will stay free, with no locked features.
 
 ## Download
 
-**[Download DartRAD IDE 1.4.0 for Windows](https://github.com/herbertalmeida64-coder/DartRAD-Studio/releases/download/v1.4.0/DartRAD_IDE_1.4.0_setup.exe)** (53 MB)
+**[Download DartRAD IDE 1.4.1 for Windows](https://github.com/herbertalmeida64-coder/DartRAD-Studio/releases/download/v1.4.1/DartRAD_IDE_1.4.1_setup.exe)** (53 MB)
 
 SHA-256 of the installer:
 
 ```
-b1fae8acb719701cc5d4cbbb74909a769662b805a9af3cfa83585872d8fd1263
+8ad0d48b04d3d4c3e976d26f702ddd92579db624a0102b633b263db903f41605
 ```
 
 To check the file you downloaded, run this in PowerShell and compare the result with the line above:
 
 ```powershell
-Get-FileHash .\DartRAD_IDE_1.4.0_setup.exe -Algorithm SHA256
+Get-FileHash .\DartRAD_IDE_1.4.1_setup.exe -Algorithm SHA256
 ```
 
 Every version is on the [Releases](https://github.com/herbertalmeida64-coder/DartRAD-Studio/releases) page.
